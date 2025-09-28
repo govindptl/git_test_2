@@ -1,1 +1,3 @@
 Hi There from new-feature branch
+The above feature is working fine,
+adding another feature.
